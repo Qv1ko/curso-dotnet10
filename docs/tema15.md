@@ -1,4 +1,4 @@
-# Tema 15: CI/CD y Automatización
+# Tema 15 - CI/CD y Automatización
 
 ## Índice
 

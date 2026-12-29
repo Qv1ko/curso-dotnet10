@@ -1,4 +1,4 @@
-# Tema 12: Seguridad en Arquitecturas Distribuidas: OAuth2, OpenID Connect y Zero Trust (.NET 10)
+# Tema 12 - Seguridad en Arquitecturas Distribuidas: OAuth2, OpenID Connect y Zero Trust (.NET 10)
 
 ## Índice
 

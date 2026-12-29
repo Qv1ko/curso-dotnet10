@@ -1,4 +1,4 @@
-# Tema 13: Resiliencia, Escalabilidad y Gestión del Estado
+# Tema 13 - Resiliencia, Escalabilidad y Gestión del Estado
 
 ## Índice
 

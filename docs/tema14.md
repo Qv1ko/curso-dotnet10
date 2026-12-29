@@ -1,4 +1,5 @@
-# Tema 14: Despliegue y Orquestación
+# Tema 14 - Despliegue y Orquestación
+
 ## Imágenes .NET 10, Docker Compose y Kubernetes
 
 **Nivel:** Intermedio-Avanzado / Avanzado

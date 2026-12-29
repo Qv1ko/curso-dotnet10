@@ -1,4 +1,4 @@
-# Tema 11: Observabilidad Avanzada y Monitorización en Microservicios (.NET 10)
+# Tema 11 - Observabilidad Avanzada y Monitorización en Microservicios (.NET 10)
 
 ## Índice
 
